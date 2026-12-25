@@ -1,0 +1,21 @@
+{
+    "name": "batch19",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "login": "mocha test/login.js --timeout 60000 --reporter mochawesome --reporter-options reportDir=mochawesome-report,reportFilename=login-report,overwrite=true",
+        "adduser": "mocha test/addUser.js --timeout 60000 --reporter mochawesome --reporter-options reportDir=mochawesome-report,reportFilename=adduser-report,overwrite=true"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "chai": "^4.5.0",
+        "mocha": "^12.0.3",
+        "mochawesome": "^8.1.1",
+        "selenium-webdriver": "^4.51.0"
+    }
+}
